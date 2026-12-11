@@ -19,6 +19,7 @@ The practical sessions cover:
 | Lab 2 | Bell States and QRoutines |
 | Lab 2b| Observable measurement |
 | Lab 3 | Quantum Full Adder |
+| Lab 3b| Quantum OR |
 | Lab 4 | Quantum Teleportation |
 | Lab 5 | Bernstein-Vazirani Algorithm |
 | Lab 6 | Grover's Search Algorithm |
